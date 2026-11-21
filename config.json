@@ -1,0 +1,14 @@
+{
+  "min_score": 0.35,
+  "min_keyword_score": 0.5,
+  "weights": {
+    "keyword": 0.55,
+    "tag": 0.25,
+    "title": 0.15,
+    "fuzzy": 0.05
+  },
+  "top_k_default": 3,
+  "top_k_max": 5,
+  "max_query_length": 500,
+  "log_path": "var/unresolved_questions.jsonl"
+}

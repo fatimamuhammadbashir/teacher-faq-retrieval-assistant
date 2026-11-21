@@ -1,0 +1,22 @@
+{
+  "sen": ["special educational needs", "inclusion", "send"],
+  "send": ["special educational needs", "sen", "inclusion"],
+  "ehcp": ["education health and care plan"],
+  "dsl": ["designated safeguarding lead"],
+  "senco": ["special educational needs coordinator"],
+  "hw": ["homework"],
+  "ict": ["technology", "computing", "devices"],
+  "ewo": ["education welfare officer"],
+  "vle": ["online learning platform"],
+  "ai": ["artificial intelligence"],
+  "field trip": ["educational visit", "trips"],
+  "parents evening": ["parents evenings"],
+  "child protection": ["safeguarding"],
+  "online safety": ["internet safety", "e safety"],
+  "marking": ["feedback", "grading"],
+  "grading": ["assessment", "marking"],
+  "report": ["reports", "progress report"],
+  "phone": ["mobile phone", "mobile phones"],
+  "mobile phone": ["mobile phones", "phone"],
+  "trip": ["educational visit", "visits"]
+}

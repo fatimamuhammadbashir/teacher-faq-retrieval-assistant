@@ -1,0 +1,39 @@
+{
+  "description": "Labelled questions used by the demo and the offline evaluation. All questions are synthetic.",
+  "answerable": [
+    {"query": "How much homework should Year 7 students get each night?", "expected_doc_id": "HW-001"},
+    {"query": "Where do teachers record homework?", "expected_doc_id": "HW-001"},
+    {"query": "Is there a homework club?", "expected_doc_id": "HW-001"},
+    {"query": "How often should core subjects give written feedback?", "expected_doc_id": "AS-002"},
+    {"query": "What do the marking codes SP and // mean?", "expected_doc_id": "AS-002"},
+    {"query": "When are subject targets reviewed?", "expected_doc_id": "AS-002"},
+    {"query": "What are the rewards for good behaviour?", "expected_doc_id": "BH-003"},
+    {"query": "What is the order of sanctions for poor behaviour?", "expected_doc_id": "BH-003"},
+    {"query": "Can students use mobile phones in lessons?", "expected_doc_id": "BH-003"},
+    {"query": "Who do I tell if I am worried about a student's safety?", "expected_doc_id": "SG-004"},
+    {"query": "How do I report a safeguarding concern?", "expected_doc_id": "SG-004"},
+    {"query": "How do I report a student absence?", "expected_doc_id": "AT-005"},
+    {"query": "What attendance level triggers monitoring?", "expected_doc_id": "AT-005"},
+    {"query": "How do I refer a student for SEN support?", "expected_doc_id": "SN-006"},
+    {"query": "What extra time can a student with SEN receive in class?", "expected_doc_id": "SN-006"},
+    {"query": "How much notice is needed to plan an educational visit?", "expected_doc_id": "TR-009"},
+    {"query": "How quickly should staff reply to parent emails?", "expected_doc_id": "PC-010"},
+    {"query": "How long are parents' evening appointments?", "expected_doc_id": "PC-010"},
+    {"query": "How many retrieval questions should start a lesson?", "expected_doc_id": "CP-011"},
+    {"query": "What is the deadline for a printing request?", "expected_doc_id": "CR-012"}
+  ],
+  "tag_filtered": [
+    {"query": "What are the classroom expectations for behaviour?", "tag": "behaviour", "expected_doc_id": "BH-003"},
+    {"query": "What support is available for SEN students?", "tag": "sen", "expected_doc_id": "SN-006"},
+    {"query": "How do we keep students safe online?", "tag": "online safety", "expected_doc_id": "IT-007"},
+    {"query": "What happens if a student misses an exam?", "tag": "exams", "expected_doc_id": "EX-008"},
+    {"query": "How do we contact parents about a concern?", "tag": "parents", "expected_doc_id": "PC-010"},
+    {"query": "What are the expectations for devices?", "tag": "ict", "expected_doc_id": "IT-007"}
+  ],
+  "unanswerable": [
+    {"query": "What is the school's policy on school uniform colours?"},
+    {"query": "How do I apply for a teaching job at the school?"},
+    {"query": "What is the cafeteria menu this week?"},
+    {"query": "When is the next school bus departing?"}
+  ]
+}

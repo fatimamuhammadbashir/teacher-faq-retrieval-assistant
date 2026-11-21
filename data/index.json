@@ -1,0 +1,1115 @@
+{
+  "schema_version": 1,
+  "document_count": 12,
+  "section_count": 47,
+  "tags": [
+    "absence",
+    "assessment",
+    "attendance",
+    "behaviour",
+    "child protection",
+    "classroom",
+    "communication",
+    "consent",
+    "curriculum",
+    "devices",
+    "examinations",
+    "exams",
+    "feedback",
+    "field trips",
+    "grading",
+    "homework",
+    "ict",
+    "inclusion",
+    "invigilation",
+    "marking",
+    "meetings",
+    "mobile phones",
+    "objectives",
+    "online safety",
+    "parents",
+    "planning",
+    "punctuality",
+    "resources",
+    "rewards",
+    "safeguarding",
+    "sanctions",
+    "sen",
+    "send",
+    "supplies",
+    "support",
+    "technology",
+    "trips",
+    "visits",
+    "wellbeing",
+    "workload"
+  ],
+  "documents": [
+    {
+      "doc_id": "AS-002",
+      "title": "Marking and Feedback Policy",
+      "owner": "Teaching and Learning Team",
+      "reviewed": "2026-09-05",
+      "tags": [
+        "assessment",
+        "grading",
+        "feedback",
+        "marking"
+      ],
+      "source_file": "data/documents/marking_and_feedback_policy.md",
+      "sections": [
+        {
+          "section_id": "AS-002-S1",
+          "heading": "Feedback frequency",
+          "text": "Core subjects should provide written feedback every two to three weeks. Foundation subjects should provide written feedback every three to four weeks. Verbal feedback should be given in every lesson where it helps learning.",
+          "keywords": [
+            "feedback",
+            "frequency",
+            "core",
+            "subject",
+            "provide",
+            "written",
+            "every",
+            "two",
+            "three",
+            "week",
+            "foundation",
+            "four"
+          ]
+        },
+        {
+          "section_id": "AS-002-S2",
+          "heading": "Marking codes",
+          "text": "Teachers use a shared set of marking codes. SP means a spelling error. // means a new paragraph is needed. ? means the sentence is unclear. A tick with a comment means the work meets the objective. Codes must be explained to students.",
+          "keywords": [
+            "marking",
+            "code",
+            "teacher",
+            "use",
+            "shared",
+            "set",
+            "sp",
+            "mean",
+            "spelling",
+            "error",
+            "new",
+            "paragraph"
+          ]
+        },
+        {
+          "section_id": "AS-002-S3",
+          "heading": "Target setting and review",
+          "text": "Each student has two or three subject targets. Targets are reviewed termly with the student and recorded in the progress tracker. Students should respond to feedback in green pen during the next lesson.",
+          "keywords": [
+            "target",
+            "setting",
+            "review",
+            "student",
+            "two",
+            "three",
+            "subject",
+            "reviewed",
+            "termly",
+            "recorded",
+            "progress",
+            "tracker"
+          ]
+        },
+        {
+          "section_id": "AS-002-S4",
+          "heading": "Reports and grades",
+          "text": "Progress reports are issued three times a year. Grades use the school's four-point scale: emerging, developing, secure, and mastery. Parents can request a meeting with the subject teacher after each report.",
+          "keywords": [
+            "report",
+            "grade",
+            "progress",
+            "issued",
+            "three",
+            "time",
+            "year",
+            "use",
+            "school",
+            "four",
+            "point",
+            "scale"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "AT-005",
+      "title": "Attendance and Punctuality Policy",
+      "owner": "Attendance Office",
+      "reviewed": "2026-09-15",
+      "tags": [
+        "attendance",
+        "absence",
+        "punctuality"
+      ],
+      "source_file": "data/documents/attendance_and_punctuality_policy.md",
+      "sections": [
+        {
+          "section_id": "AT-005-S1",
+          "heading": "Reporting absence",
+          "text": "Parents should report a student absence by phone or email before 8:30am on each day of absence. The attendance email address is attendance@example-school.test. The school will send a text message if no reason is received by 9:30am.",
+          "keywords": [
+            "reporting",
+            "absence",
+            "parent",
+            "report",
+            "student",
+            "phone",
+            "email",
+            "before",
+            "8",
+            "30am",
+            "day",
+            "attendance"
+          ]
+        },
+        {
+          "section_id": "AT-005-S2",
+          "heading": "Authorised absence",
+          "text": "Medical appointments and illness are authorised when evidence is provided. Planned absence, such as a family event, requires a written request at least five school days in advance. Holidays in term time are not normally authorised.",
+          "keywords": [
+            "authorised",
+            "absence",
+            "medical",
+            "appointment",
+            "illness",
+            "evidence",
+            "provided",
+            "planned",
+            "such",
+            "family",
+            "event",
+            "require"
+          ]
+        },
+        {
+          "section_id": "AT-005-S3",
+          "heading": "Lateness",
+          "text": "The school day starts at 8:40am. Students who arrive after registration must sign in at reception and receive a late mark. Repeated lateness is discussed with parents and may lead to a punctuality plan.",
+          "keywords": [
+            "lateness",
+            "school",
+            "day",
+            "start",
+            "8",
+            "40am",
+            "student",
+            "arrive",
+            "after",
+            "registration",
+            "sign",
+            "reception"
+          ]
+        },
+        {
+          "section_id": "AT-005-S4",
+          "heading": "Attendance monitoring",
+          "text": "Attendance is reviewed every two weeks. Students below 90 percent attendance are monitored by the attendance officer. Attendance below 80 percent triggers a meeting with the education welfare officer.",
+          "keywords": [
+            "attendance",
+            "monitoring",
+            "reviewed",
+            "every",
+            "two",
+            "week",
+            "student",
+            "below",
+            "90",
+            "percent",
+            "monitored",
+            "officer"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "BH-003",
+      "title": "Behaviour and Rewards Policy",
+      "owner": "Pastoral Team",
+      "reviewed": "2026-09-10",
+      "tags": [
+        "behaviour",
+        "sanctions",
+        "rewards",
+        "mobile phones"
+      ],
+      "source_file": "data/documents/behaviour_and_rewards_policy.md",
+      "sections": [
+        {
+          "section_id": "BH-003-S1",
+          "heading": "Classroom expectations",
+          "text": "Students should arrive on time, bring the correct equipment, and follow the first instruction given by the teacher. Teachers greet students at the door and start the lesson with a short retrieval task.",
+          "keywords": [
+            "classroom",
+            "expectation",
+            "student",
+            "arrive",
+            "time",
+            "bring",
+            "correct",
+            "equipment",
+            "follow",
+            "first",
+            "instruction",
+            "given"
+          ]
+        },
+        {
+          "section_id": "BH-003-S2",
+          "heading": "Rewards",
+          "text": "Positive praise points are awarded for effort, kindness, and improvement. Students who reach 25 praise points receive a certificate. The top ten praise point earners in each year group join the end-of-term rewards trip.",
+          "keywords": [
+            "reward",
+            "positive",
+            "praise",
+            "point",
+            "awarded",
+            "effort",
+            "kindness",
+            "improvement",
+            "student",
+            "reach",
+            "25",
+            "receive"
+          ]
+        },
+        {
+          "section_id": "BH-003-S3",
+          "heading": "Sanctions",
+          "text": "The usual sequence is a verbal warning, a seat change, a break-time detention, a department detention, and a referral to the head of year. Serious incidents, including bullying or violence, go straight to a senior leader. Sanctions are recorded on the behaviour log.",
+          "keywords": [
+            "sanction",
+            "usual",
+            "sequence",
+            "verbal",
+            "warning",
+            "seat",
+            "change",
+            "break",
+            "time",
+            "detention",
+            "department",
+            "referral"
+          ]
+        },
+        {
+          "section_id": "BH-003-S4",
+          "heading": "Mobile phones",
+          "text": "Mobile phones must be switched off and kept in bags during lessons. If a phone is seen or heard, the teacher asks for it and stores it in the school office. Repeated phone use leads to a phone ban and a meeting with parents.",
+          "keywords": [
+            "mobile",
+            "phone",
+            "switched",
+            "off",
+            "kept",
+            "bag",
+            "during",
+            "lesson",
+            "seen",
+            "heard",
+            "teacher",
+            "ask"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "CP-011",
+      "title": "Curriculum Planning Framework",
+      "owner": "Curriculum Team",
+      "reviewed": "2026-10-01",
+      "tags": [
+        "curriculum",
+        "planning",
+        "objectives"
+      ],
+      "source_file": "data/documents/curriculum_planning_framework.md",
+      "sections": [
+        {
+          "section_id": "CP-011-S1",
+          "heading": "Long-term planning",
+          "text": "Each subject has a three-year curriculum plan that sets out the big ideas and the sequence of units. Plans are reviewed every year and shared on the curriculum drive. Teachers should check that prior knowledge is revisited before a new unit.",
+          "keywords": [
+            "long",
+            "term",
+            "planning",
+            "subject",
+            "three",
+            "year",
+            "curriculum",
+            "plan",
+            "set",
+            "out",
+            "big",
+            "idea"
+          ]
+        },
+        {
+          "section_id": "CP-011-S2",
+          "heading": "Lesson objectives",
+          "text": "Every lesson should share a clear learning objective written as an \"I can\" statement. The objective should be linked to the unit plan and to the assessment for that unit. Teachers should refer back to the objective during the lesson.",
+          "keywords": [
+            "lesson",
+            "objective",
+            "every",
+            "share",
+            "clear",
+            "learning",
+            "written",
+            "statement",
+            "linked",
+            "unit",
+            "plan",
+            "assessment"
+          ]
+        },
+        {
+          "section_id": "CP-011-S3",
+          "heading": "Retrieval practice",
+          "text": "Lessons should begin with a short retrieval quiz of about five questions. The quiz should revisit content from the previous week, the previous unit, and the same time last year. Teachers should review the answers and address gaps.",
+          "keywords": [
+            "retrieval",
+            "practice",
+            "lesson",
+            "begin",
+            "short",
+            "quiz",
+            "five",
+            "question",
+            "revisit",
+            "content",
+            "previou",
+            "week"
+          ]
+        },
+        {
+          "section_id": "CP-011-S4",
+          "heading": "Resources and differentiation",
+          "text": "Teachers should adapt tasks so that all students can access the objective. Scaffolds, extension tasks, and key word lists should be stored in the shared resources folder. Teachers should plan at least one scaffold and one extension task for every lesson.",
+          "keywords": [
+            "resource",
+            "differentiation",
+            "teacher",
+            "adapt",
+            "task",
+            "all",
+            "student",
+            "access",
+            "objective",
+            "scaffold",
+            "extension",
+            "key"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "CR-012",
+      "title": "Classroom Resources Guide",
+      "owner": "Operations Team",
+      "reviewed": "2026-10-03",
+      "tags": [
+        "classroom",
+        "resources",
+        "supplies"
+      ],
+      "source_file": "data/documents/classroom_resources_guide.md",
+      "sections": [
+        {
+          "section_id": "CR-012-S1",
+          "heading": "Stationery and supplies",
+          "text": "Teachers should request stationery from the operations office using the online form. Standard orders arrive within three school days. Emergency supplies are kept in the staff room cupboard.",
+          "keywords": [
+            "stationery",
+            "supply",
+            "teacher",
+            "request",
+            "operation",
+            "office",
+            "using",
+            "online",
+            "form",
+            "standard",
+            "order",
+            "arrive"
+          ]
+        },
+        {
+          "section_id": "CR-012-S2",
+          "heading": "Printing and photocopying",
+          "text": "Printing requests should be sent to reprographics at least 48 hours before the lesson. Class sets are limited to 30 copies unless the head of department approves more. Printing should be double-sided and in black and white where possible.",
+          "keywords": [
+            "printing",
+            "photocopying",
+            "request",
+            "sent",
+            "reprographic",
+            "least",
+            "48",
+            "hour",
+            "before",
+            "lesson",
+            "class",
+            "set"
+          ]
+        },
+        {
+          "section_id": "CR-012-S3",
+          "heading": "Booking equipment",
+          "text": "Laptops, projectors, and visualisers can be booked through the equipment calendar. Bookings should be made at least 24 hours in advance. Equipment must be returned to the storage cupboard at the end of the lesson.",
+          "keywords": [
+            "booking",
+            "equipment",
+            "laptop",
+            "projector",
+            "visualiser",
+            "booked",
+            "through",
+            "calendar",
+            "least",
+            "24",
+            "hour",
+            "advance"
+          ]
+        },
+        {
+          "section_id": "CR-012-S4",
+          "heading": "Room changes",
+          "text": "Room changes are posted on the staff notice board and sent by email. Teachers should check the notice board at the start of the day. Repeated room clashes should be reported to the timetabling office.",
+          "keywords": [
+            "room",
+            "change",
+            "posted",
+            "staff",
+            "notice",
+            "board",
+            "sent",
+            "email",
+            "teacher",
+            "check",
+            "start",
+            "day"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "EX-008",
+      "title": "Examination Procedures",
+      "owner": "Examinations Office",
+      "reviewed": "2026-09-22",
+      "tags": [
+        "exams",
+        "examinations",
+        "invigilation"
+      ],
+      "source_file": "data/documents/examination_procedures.md",
+      "sections": [
+        {
+          "section_id": "EX-008-S1",
+          "heading": "Timetables and entry",
+          "text": "The exam timetable is published six weeks before the exam series. Students should check their entries and report clashes to the examinations officer within five school days. Late entries may incur an additional fee.",
+          "keywords": [
+            "timetable",
+            "entry",
+            "exam",
+            "published",
+            "six",
+            "week",
+            "before",
+            "sery",
+            "student",
+            "check",
+            "report",
+            "clashe"
+          ]
+        },
+        {
+          "section_id": "EX-008-S2",
+          "heading": "Conduct in the exam room",
+          "text": "Students must leave phones and smart watches outside the exam room. A clear water bottle with the label removed is allowed. Students must remain silent and follow the invigilator's instructions. Talking or looking at another student's paper may lead to disqualification.",
+          "keywords": [
+            "conduct",
+            "exam",
+            "room",
+            "student",
+            "leave",
+            "phone",
+            "smart",
+            "watche",
+            "outside",
+            "clear",
+            "water",
+            "bottle"
+          ]
+        },
+        {
+          "section_id": "EX-008-S3",
+          "heading": "Access arrangements",
+          "text": "Extra time, a separate room, a reader, or a scribe may be approved as an access arrangement. Arrangements are based on evidence and must be approved by the examinations officer before the exam series. Students should practise using their arrangements in class.",
+          "keywords": [
+            "access",
+            "arrangement",
+            "extra",
+            "time",
+            "separate",
+            "room",
+            "reader",
+            "scribe",
+            "approved",
+            "based",
+            "evidence",
+            "examination"
+          ]
+        },
+        {
+          "section_id": "EX-008-S4",
+          "heading": "Absence and illness",
+          "text": "If a student misses an exam through illness, parents should contact the school before 9am. Medical evidence is required for special consideration. The examinations officer will explain the options and deadlines.",
+          "keywords": [
+            "absence",
+            "illness",
+            "student",
+            "misse",
+            "exam",
+            "through",
+            "parent",
+            "contact",
+            "school",
+            "before",
+            "9am",
+            "medical"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "HW-001",
+      "title": "Homework Policy",
+      "owner": "Academic Office",
+      "reviewed": "2026-09-01",
+      "tags": [
+        "homework",
+        "workload",
+        "assessment"
+      ],
+      "source_file": "data/documents/homework_policy.md",
+      "sections": [
+        {
+          "section_id": "HW-001-S1",
+          "heading": "Time expectations",
+          "text": "Year 7 students should expect 45 to 60 minutes of homework per night. Year 8 students should expect 60 to 75 minutes. Year 9 students should expect 75 to 90 minutes. Students in Years 10 and 11 should expect 90 to 120 minutes, including revision and coursework.",
+          "keywords": [
+            "time",
+            "expectation",
+            "year",
+            "7",
+            "student",
+            "expect",
+            "45",
+            "60",
+            "minute",
+            "homework",
+            "night",
+            "8"
+          ]
+        },
+        {
+          "section_id": "HW-001-S2",
+          "heading": "Setting and recording",
+          "text": "Teachers must set homework in the shared planner and publish it on the online learning platform within 24 hours of the lesson. Every task must have a clear deadline at least 48 hours after it is set. Teachers should record whether homework was completed.",
+          "keywords": [
+            "setting",
+            "recording",
+            "teacher",
+            "set",
+            "homework",
+            "shared",
+            "planner",
+            "publish",
+            "online",
+            "learning",
+            "platform",
+            "within"
+          ]
+        },
+        {
+          "section_id": "HW-001-S3",
+          "heading": "Support and missed homework",
+          "text": "The homework club runs every Tuesday and Thursday from 3:30pm to 4:30pm in the library. Students who miss a deadline should attend catch-up the following week. Persistent missed homework is discussed with the head of year and may lead to a department detention.",
+          "keywords": [
+            "support",
+            "missed",
+            "homework",
+            "club",
+            "run",
+            "every",
+            "tuesday",
+            "thursday",
+            "3",
+            "30pm",
+            "4",
+            "library"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "IT-007",
+      "title": "Acceptable Use of Technology",
+      "owner": "IT Services",
+      "reviewed": "2026-09-20",
+      "tags": [
+        "ict",
+        "devices",
+        "online safety",
+        "technology"
+      ],
+      "source_file": "data/documents/acceptable_use_of_technology.md",
+      "sections": [
+        {
+          "section_id": "IT-007-S1",
+          "heading": "Laptop and tablet use",
+          "text": "Students may use a school laptop or tablet when a teacher directs them to. Devices must be charged before the lesson and used only for learning tasks. Games and personal messaging are not allowed during lessons.",
+          "keywords": [
+            "laptop",
+            "tablet",
+            "use",
+            "student",
+            "school",
+            "teacher",
+            "direct",
+            "device",
+            "charged",
+            "before",
+            "lesson",
+            "used"
+          ]
+        },
+        {
+          "section_id": "IT-007-S2",
+          "heading": "Online safety",
+          "text": "Students should report harmful content, cyberbullying, or contact from strangers to a trusted adult or the designated online safety lead. The school filters internet access, but filtering is not a substitute for supervision.",
+          "keywords": [
+            "online",
+            "safety",
+            "student",
+            "report",
+            "harmful",
+            "content",
+            "cyberbullying",
+            "contact",
+            "stranger",
+            "trusted",
+            "adult",
+            "designated"
+          ]
+        },
+        {
+          "section_id": "IT-007-S3",
+          "heading": "Passwords and accounts",
+          "text": "Students must never share passwords. Passwords should be at least 12 characters long and changed if there is any suspicion of compromise. Lost or stolen devices must be reported to IT Services immediately.",
+          "keywords": [
+            "password",
+            "account",
+            "student",
+            "never",
+            "share",
+            "least",
+            "12",
+            "character",
+            "long",
+            "changed",
+            "any",
+            "suspicion"
+          ]
+        },
+        {
+          "section_id": "IT-007-S4",
+          "heading": "Artificial intelligence tools",
+          "text": "Students may use artificial intelligence tools for brainstorming and checking their understanding when the teacher allows it. Any use of an AI tool must be acknowledged in the work. Students must not submit AI-generated text as their own writing.",
+          "keywords": [
+            "artificial",
+            "intelligence",
+            "tool",
+            "student",
+            "use",
+            "brainstorming",
+            "checking",
+            "understanding",
+            "teacher",
+            "allow",
+            "any",
+            "ai"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "PC-010",
+      "title": "Parent Communication Guide",
+      "owner": "Communications Team",
+      "reviewed": "2026-09-28",
+      "tags": [
+        "parents",
+        "communication",
+        "meetings"
+      ],
+      "source_file": "data/documents/parent_communication_guide.md",
+      "sections": [
+        {
+          "section_id": "PC-010-S1",
+          "heading": "Preferred channels",
+          "text": "The school's main email address is office@example-school.test. Staff should aim to reply to parent emails within two school days. Urgent safeguarding concerns should be reported by phone rather than email. Letters are sent home for whole-school notices.",
+          "keywords": [
+            "preferred",
+            "channel",
+            "school",
+            "main",
+            "email",
+            "address",
+            "office",
+            "example",
+            "test",
+            "staff",
+            "aim",
+            "reply"
+          ]
+        },
+        {
+          "section_id": "PC-010-S2",
+          "heading": "Parents' evenings",
+          "text": "Parents' evenings are held once per term. Appointments are five minutes long and are booked through the online booking system. Parents who need longer should request a separate meeting with the subject teacher.",
+          "keywords": [
+            "parent",
+            "evening",
+            "held",
+            "once",
+            "term",
+            "appointment",
+            "five",
+            "minute",
+            "long",
+            "booked",
+            "through",
+            "online"
+          ]
+        },
+        {
+          "section_id": "PC-010-S3",
+          "heading": "Raising a concern",
+          "text": "Parents should contact the form tutor first for pastoral concerns or the subject teacher for academic concerns. If the concern is not resolved, it can be escalated to the head of year. A formal complaint must be made in writing to the headteacher.",
+          "keywords": [
+            "raising",
+            "concern",
+            "parent",
+            "contact",
+            "form",
+            "tutor",
+            "first",
+            "pastoral",
+            "subject",
+            "teacher",
+            "academic",
+            "not"
+          ]
+        },
+        {
+          "section_id": "PC-010-S4",
+          "heading": "Translation and accessibility",
+          "text": "The school can arrange an interpreter for meetings and can provide letters in large print. Parents should ask the office at least five school days before the meeting so that arrangements can be made.",
+          "keywords": [
+            "translation",
+            "accessibility",
+            "school",
+            "arrange",
+            "interpreter",
+            "meeting",
+            "provide",
+            "letter",
+            "large",
+            "print",
+            "parent",
+            "ask"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "SG-004",
+      "title": "Safeguarding Overview",
+      "owner": "Designated Safeguarding Lead",
+      "reviewed": "2026-09-12",
+      "tags": [
+        "safeguarding",
+        "child protection",
+        "wellbeing"
+      ],
+      "source_file": "data/documents/safeguarding_overview.md",
+      "sections": [
+        {
+          "section_id": "SG-004-S1",
+          "heading": "Reporting a concern",
+          "text": "Any staff member who is worried about a student's safety must report the concern to the Designated Safeguarding Lead (DSL) on the same day. Concerns are recorded on the secure safeguarding system. Staff should not investigate the concern themselves or promise confidentiality.",
+          "keywords": [
+            "reporting",
+            "concern",
+            "any",
+            "staff",
+            "member",
+            "worried",
+            "student",
+            "safety",
+            "report",
+            "designated",
+            "safeguarding",
+            "lead"
+          ]
+        },
+        {
+          "section_id": "SG-004-S2",
+          "heading": "Designated safeguarding leads",
+          "text": "The DSL leads the safeguarding team. A deputy DSL is available whenever the DSL is absent. The safeguarding team meets weekly to review open concerns and referrals.",
+          "keywords": [
+            "designated",
+            "safeguarding",
+            "lead",
+            "dsl",
+            "team",
+            "deputy",
+            "available",
+            "whenever",
+            "absent",
+            "meet",
+            "weekly",
+            "review"
+          ]
+        },
+        {
+          "section_id": "SG-004-S3",
+          "heading": "Confidentiality and records",
+          "text": "Safeguarding records are stored securely and shared only with staff who need them. Information is shared with external agencies when the law requires it. Staff should never keep separate safeguarding notes.",
+          "keywords": [
+            "confidentiality",
+            "record",
+            "safeguarding",
+            "stored",
+            "securely",
+            "shared",
+            "only",
+            "staff",
+            "information",
+            "external",
+            "agency",
+            "law"
+          ]
+        },
+        {
+          "section_id": "SG-004-S4",
+          "heading": "Visitors and volunteers",
+          "text": "All visitors and volunteers must sign in at reception and wear a visitor badge. Volunteers who work with students unsupervised must complete a background check before starting.",
+          "keywords": [
+            "visitor",
+            "volunteer",
+            "all",
+            "sign",
+            "reception",
+            "wear",
+            "badge",
+            "work",
+            "student",
+            "unsupervised",
+            "complete",
+            "background"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "SN-006",
+      "title": "Special Educational Needs and Inclusion Policy",
+      "owner": "Inclusion Team",
+      "reviewed": "2026-09-18",
+      "tags": [
+        "sen",
+        "send",
+        "inclusion",
+        "support"
+      ],
+      "source_file": "data/documents/special_educational_needs_policy.md",
+      "sections": [
+        {
+          "section_id": "SN-006-S1",
+          "heading": "Identification and support",
+          "text": "Teachers who think a student needs additional support should complete a referral to the SENCO. The school uses a graduated approach: assess, plan, do, review. Parents are involved at every stage.",
+          "keywords": [
+            "identification",
+            "support",
+            "teacher",
+            "think",
+            "student",
+            "additional",
+            "complete",
+            "referral",
+            "senco",
+            "school",
+            "use",
+            "graduated"
+          ]
+        },
+        {
+          "section_id": "SN-006-S2",
+          "heading": "Education, Health and Care Plans",
+          "text": "Students with an Education, Health and Care Plan (EHCP) receive an annual review. The SENCO coordinates the review with parents, the local authority, and relevant professionals. Targets are reviewed each term.",
+          "keywords": [
+            "education",
+            "health",
+            "care",
+            "plan",
+            "student",
+            "ehcp",
+            "receive",
+            "annual",
+            "review",
+            "senco",
+            "coordinate",
+            "parent"
+          ]
+        },
+        {
+          "section_id": "SN-006-S3",
+          "heading": "Reasonable adjustments",
+          "text": "Reasonable adjustments may include extra time, a quiet room, large print, a reader, a scribe, or movement breaks. Adjustments are recorded in the student's support plan and reviewed every term.",
+          "keywords": [
+            "reasonable",
+            "adjustment",
+            "include",
+            "extra",
+            "time",
+            "quiet",
+            "room",
+            "large",
+            "print",
+            "reader",
+            "scribe",
+            "movement"
+          ]
+        },
+        {
+          "section_id": "SN-006-S4",
+          "heading": "Working with parents",
+          "text": "The SENCO meets parents of students on the SEN register three times a year. Parents can request a meeting at any time through the school office. The school provides an interpreter when needed.",
+          "keywords": [
+            "working",
+            "parent",
+            "senco",
+            "meet",
+            "student",
+            "sen",
+            "register",
+            "three",
+            "time",
+            "year",
+            "request",
+            "meeting"
+          ]
+        }
+      ]
+    },
+    {
+      "doc_id": "TR-009",
+      "title": "Educational Visits Policy",
+      "owner": "Trips Coordinator",
+      "reviewed": "2026-09-25",
+      "tags": [
+        "trips",
+        "visits",
+        "consent",
+        "field trips"
+      ],
+      "source_file": "data/documents/educational_visits_policy.md",
+      "sections": [
+        {
+          "section_id": "TR-009-S1",
+          "heading": "Approval and planning",
+          "text": "Staff should give at least six weeks notice by submitting a visit request before the proposed date. Every visit needs a risk assessment, an itinerary, and approval from the headteacher. Visits involving an overnight stay need at least twelve weeks notice.",
+          "keywords": [
+            "approval",
+            "planning",
+            "staff",
+            "least",
+            "six",
+            "week",
+            "notice",
+            "submitting",
+            "visit",
+            "request",
+            "before",
+            "proposed"
+          ]
+        },
+        {
+          "section_id": "TR-009-S2",
+          "heading": "Consent and payments",
+          "text": "Parents must sign a consent form before a student can take part. Payments are voluntary contributions; no student is excluded because their family cannot pay. The school can use the pupil premium fund to cover costs in confidence.",
+          "keywords": [
+            "consent",
+            "payment",
+            "parent",
+            "sign",
+            "form",
+            "before",
+            "student",
+            "take",
+            "part",
+            "voluntary",
+            "contribution",
+            "no"
+          ]
+        },
+        {
+          "section_id": "TR-009-S3",
+          "heading": "Ratios and supervision",
+          "text": "The minimum supervision ratio is one adult to ten students for primary visits and one adult to fifteen students for secondary visits. At least one adult must hold a current first aid certificate. Staff should carry a charged phone and the emergency contact list.",
+          "keywords": [
+            "ratio",
+            "supervision",
+            "minimum",
+            "one",
+            "adult",
+            "ten",
+            "student",
+            "primary",
+            "visit",
+            "fifteen",
+            "secondary",
+            "least"
+          ]
+        },
+        {
+          "section_id": "TR-009-S4",
+          "heading": "Emergency procedures",
+          "text": "The trip leader is responsible for the group and must report any incident to the school office as soon as it is safe to do so. In an emergency, staff should call the emergency services first, then the school. A written incident report is required within 24 hours.",
+          "keywords": [
+            "emergency",
+            "procedure",
+            "trip",
+            "leader",
+            "responsible",
+            "group",
+            "report",
+            "any",
+            "incident",
+            "school",
+            "office",
+            "soon"
+          ]
+        }
+      ]
+    }
+  ]
+}

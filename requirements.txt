@@ -1,0 +1,7 @@
+# This project uses only the Python 3.13 standard library.
+# There are no third-party packages to install.
+#
+# Optional virtual environment:
+#   py -3.13 -m venv .venv
+#   .venv\Scripts\activate
+#   python -m pip install -r requirements.txt
