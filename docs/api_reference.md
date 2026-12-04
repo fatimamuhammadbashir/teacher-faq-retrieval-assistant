@@ -6,11 +6,21 @@
 http://127.0.0.1:8000
 ```
 
-Start the server from the project folder:
+Start the API from the project folder:
 
 ```powershell
 python app.py serve --port 8000
 ```
+
+Start the API plus the built React application:
+
+```powershell
+python app.py serve-ui --port 8000
+```
+
+`serve-ui` serves the frontend from `frontend/dist` and adds SPA fallback for
+routes such as `/library/HW-001`. Every JSON endpoint below is also available
+under `/api/...` (for example `/api/search`); the aliases call the same engine.
 
 The server binds to `127.0.0.1` only. It has no authentication and makes no
 external calls. It has no endpoints that modify the document index, but
@@ -186,12 +196,61 @@ window.
 }
 ```
 
+## GET /api/meta
+
+Returns the configuration and index facts used by the browser app. This endpoint
+is only exposed under `/api/meta`.
+
+```json
+{
+  "service": "teacher-faq-retrieval",
+  "version": "1.0.0",
+  "document_count": 12,
+  "section_count": 47,
+  "tag_count": 40,
+  "tags": ["absence", "assessment", "..."],
+  "last_reviewed": "2026-10-03",
+  "unresolved_count": 0,
+  "limits": {
+    "top_k_default": 3,
+    "top_k_max": 5,
+    "max_query_length": 500
+  },
+  "thresholds": {
+    "min_score": 0.35,
+    "min_keyword_score": 0.5
+  },
+  "weights": {
+    "keyword": 0.55,
+    "tag": 0.25,
+    "title": 0.15,
+    "fuzzy": 0.05
+  },
+  "sample_questions": {
+    "answerable": ["..."],
+    "tag_filtered": [{"query": "...", "tag": "exams"}],
+    "unanswerable": ["..."]
+  }
+}
+```
+
+The sample-question payload contains question text only, never expected answers.
+
+## Static application
+
+`serve-ui` serves `frontend/dist` on the same origin. Unknown paths without a
+file extension return `index.html` so React Router can resolve client-side
+routes. Missing assets return JSON `404`. HTML responses include a
+Content-Security-Policy; all responses include `X-Content-Type-Options:
+nosniff`, `Referrer-Policy: no-referrer`, and `X-Frame-Options: DENY`.
+
 ## Error codes
 
 | Status | Type | Cause |
 |---|---|---|
 | 400 | `invalid_request` | Missing/blank `q`, long query, bad `top_k`, unknown tag, bad `limit` |
 | 404 | `not_found` | Unknown path or document ID |
+| 404 | `frontend_not_built` | `serve-ui` cannot find `frontend/dist/index.html` |
 | 500 | `internal_error` | Unexpected server failure; details are not exposed |
 
 ## Examples

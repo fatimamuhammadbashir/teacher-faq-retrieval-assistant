@@ -3,10 +3,11 @@
 A small, offline tool that helps teachers find the right passage in an approved
 school-policy index, with a citation for every answer. It is a rule-based
 retrieval prototype: no paid API, no API keys, and no internet connection are
-required.
+required. The same Python engine powers a CLI, a local JSON API, and a routed
+React browser application called **Policy Desk**.
 
-**Status:** complete prototype, tested, and documented. This is Project 1 of the
-8 FIP Beginner capstone projects.
+**Status:** complete prototype with a browser interface, tested and documented.
+This is Project 1 of the 8 FIP Beginner capstone projects.
 
 > **Sample data notice:** all 12 policy documents in `data/documents/` are
 > synthetic examples written for this capstone. They are not real school
@@ -23,19 +24,25 @@ than unsupported assertions**. This project implements all four:
 | FIP requirement | Implementation |
 |---|---|
 | Curated document index | 12 approved Markdown documents compiled into `data/index.json` (47 sections) |
-| Search endpoint | Local JSON API: `GET /search` on a standard-library HTTP server |
+| Search endpoint | Local JSON API: `GET /search` (and `/api/search`) on a standard-library HTTP server |
+| Browser application | React 19 + TypeScript + Vite UI with Ask, Policy library, Policy detail, Unanswered log, and How it works pages |
 | Cited answers | Every answer is a verbatim excerpt plus document, section, file, owner, review date, and score |
-| Unresolved-question log | Append-only JSONL log with timestamp, reason, best candidate, and redacted query |
+| Unresolved-question log | Append-only JSONL log with timestamp, reason, best candidate, and redacted query, browsable in the UI |
 | Rule-based matching | Keyword + curriculum-tag scoring with a transparent score breakdown |
-| Show matching source | Citation block on every result and every CLI answer |
+| Show matching source | Citation block on every result, with copy-citation controls in the app |
 | Fallback when no answer | Score and keyword thresholds return an explicit refusal, never a guess |
-| Sample data, tests, demo, README | 12 documents, 30 labelled questions, 82 offline tests, demo transcript, this README |
+| Sample data, tests, demo, README | 12 documents, 30 labelled questions, 98 Python tests, 37 frontend tests, demo transcript, this README |
 
 ---
 
 ## Quick start
 
-Requirements: **Python 3.13** (the project uses only the standard library).
+Requirements:
+
+- **Python 3.13** for the retrieval engine, API, and web server (standard
+  library only).
+- **Node.js 20+ and npm** to install and build the React frontend. Node is not
+  needed to run the Python CLI or the JSON API.
 
 Open a terminal in the project folder (the folder containing `app.py`), then run:
 
@@ -47,9 +54,20 @@ python -m pip install -r requirements.txt
 # Check the curated index (no network, no API key)
 python app.py validate
 
-# Ask a question
+# Ask a question in the terminal
 python app.py ask "How much homework should Year 7 students get each night?"
+
+# Build and run the browser application
+cd frontend
+npm install
+npm run build
+cd ..
+python app.py serve-ui
 ```
+
+Open **http://127.0.0.1:8000**. The Python server serves both the built React
+app and its `/api` endpoints from one local port. `npm install` downloads the
+frontend packages once; the running application makes no external calls.
 
 `requirements.txt` contains no third-party packages. The virtual environment is
 optional, but it keeps the project isolated.
@@ -67,14 +85,19 @@ editing a document in `data/documents/`.
 | `python app.py ask "QUESTION" --tag exams` | Restrict the search to one curriculum tag |
 | `python app.py ask "QUESTION" --top-k 2 --json` | Return two results as JSON |
 | `python app.py search "QUERY"` | Show ranked sections and sources |
-| `python app.py serve --port 8000` | Start the local JSON search endpoint |
+| `python app.py serve --port 8000` | Start the JSON API only (used with the Vite dev server) |
+| `python app.py serve-ui --port 8000` | Serve the built React app and its API from one port |
 | `python app.py unresolved --limit 10` | Show recent unanswered questions |
 | `python app.py validate` | Verify that the index matches the documents |
 | `python app.py demo` | Run the short scripted demonstration |
-| `python -m unittest discover -s tests -v` | Run the full offline test suite |
+| `python -m unittest discover -s tests -v` | Run the full offline Python test suite |
+| `cd frontend; npm run dev` | Start the Vite dev server on port 5173 with an API proxy |
+| `cd frontend; npm run build` | Type-check and build the React app into `frontend/dist` |
+| `cd frontend; npm test` | Run the frontend test suite (Vitest + Testing Library) |
 
-All commands run from the project folder. `--log PATH` overrides the
-unresolved-question log location when needed.
+All Python commands run from the project folder. `--log PATH` overrides the
+unresolved-question log location when needed. `serve-ui` also accepts
+`--static-dir PATH` if the build lives somewhere else.
 
 ### Example output
 
@@ -122,22 +145,85 @@ Suggestions are titles only. They are never presented as an answer.
 
 ---
 
+## Browser application (Policy Desk)
+
+The browser app is a routed React 19 + TypeScript interface over the same
+Python engine. It is not a mock-up: every count, document, answer, score,
+unanswered record, and threshold comes from the running local API.
+
+| Page | What it does |
+|---|---|
+| **Ask a question** | Question composer with policy-area and result-count controls, real sample questions, cited answer, score breakdown, refusal state with non-answer suggestions, and per-device recent questions |
+| **Policy library** | All 12 approved documents with client-side search, policy-area and owner filters, URL tag support, empty/loading/error states |
+| **Policy detail** | Full approved text by section, owner and review date, table of contents, indexed terms, citation copy, and a link back to the assistant |
+| **Unanswered log** | Real JSONL records with reason, best candidate, score, limit selector, refresh, and redaction notice |
+| **How it works** | Live configuration from `/api/meta`: thresholds, score weights, privacy boundaries, and current index counts |
+
+### Development mode
+
+Run the API and Vite in two terminals:
+
+```powershell
+# Terminal 1 - Python API on port 8000
+python app.py serve
+
+# Terminal 2 - Vite dev server on port 5173
+cd frontend
+npm run dev
+```
+
+Open **http://localhost:5173**. Vite proxies `/api` to `127.0.0.1:8000`, so the
+frontend uses relative URLs and needs no configuration.
+
+### Production-style mode
+
+```powershell
+cd frontend
+npm run build
+cd ..
+python app.py serve-ui
+```
+
+Open **http://127.0.0.1:8000**. The server hosts `frontend/dist`, serves
+`index.html` for client-side routes such as `/library/HW-001`, and exposes the
+same API under both `/api/...` and the original `/...` paths.
+
+### Frontend architecture
+
+- `frontend/src/pages/` - the five routed pages plus a not-found state.
+- `frontend/src/components/` - app shell, composer, answer/fallback panels,
+  score meter, state components, and toast provider.
+- `frontend/src/api.ts` - typed fetch client with structured `ApiError`
+  handling and a clear offline message.
+- `frontend/src/hooks/` - abortable resource loading and local-storage recent
+  questions.
+- `frontend/src/index.css` - the responsive design system, including mobile
+  navigation, stacked layouts, and reduced-motion support.
+
+The app never fabricates data. If the API is unavailable it shows an offline
+banner with a retry control; if a search is refused it shows the engine's
+fallback message and labels suggestions as **not answers**.
+
+---
+
 ## Local search endpoint
 
 The API uses Python's `http.server` and binds to `127.0.0.1` by default. It is a
-local demonstration service, not a public deployment.
-
-```powershell
-python app.py serve --port 8000
-```
+local demonstration service, not a public deployment. `python app.py serve`
+starts the API only; `python app.py serve-ui` adds the built React app.
 
 | Method | Path | Purpose |
 |---|---|---|
-| GET | `/health` | Status, document count, section count |
-| GET | `/search?q=...&tag=...&top_k=3` | Ranked cited results |
-| GET | `/documents` | List indexed documents and tags |
-| GET | `/document/{doc_id}` | Full approved document |
-| GET | `/unresolved?limit=20` | Recent unanswered questions |
+| GET | `/health` or `/api/health` | Status, document count, section count |
+| GET | `/search?q=...&tag=...&top_k=3` or `/api/search?...` | Ranked cited results |
+| GET | `/documents` or `/api/documents` | List indexed documents and tags |
+| GET | `/document/{doc_id}` or `/api/document/{doc_id}` | Full approved document |
+| GET | `/unresolved?limit=20` or `/api/unresolved?limit=20` | Recent unanswered questions |
+| GET | `/api/meta` | Tag list, limits, thresholds, weights, index counts, sample questions |
+
+The `/api` aliases exist so the React client has a stable namespace. They call
+the same matcher, answerer, and unresolved log as the original endpoints, so
+existing clients keep working unchanged.
 
 ```powershell
 $q = [uri]::EscapeDataString("How much homework should Year 7 get?")
@@ -215,9 +301,21 @@ not learned. The full rationale is in `docs/design.md`.
 |   |-- answerer.py             # cited answers, fallback, excerpt selection
 |   |-- prompt_templates.py     # citation-first prompt contract
 |   |-- unresolved_log.py       # JSONL append and redaction
-|   |-- api_server.py           # local JSON endpoints
+|   |-- api_server.py           # legacy local JSON endpoints
+|   |-- web_server.py           # /api aliases, React static hosting, security headers
 |   |-- config.py               # configuration validation
 |   `-- cli.py                  # commands and formatting
+|-- frontend\
+|   |-- package.json            # React 19, TypeScript, Vite, Vitest
+|   |-- index.html
+|   |-- src\
+|   |   |-- pages\              # Ask, Library, Document, Unanswered, How it works
+|   |   |-- components\         # shell, composer, answer/fallback, states
+|   |   |-- hooks\              # API resources and recent questions
+|   |   |-- api.ts              # typed fetch client
+|   |   |-- types.ts
+|   |   `-- index.css           # responsive design system
+|   `-- dist\                   # generated build, ignored by Git
 |-- data\
 |   |-- documents\              # 12 synthetic Markdown policies
 |   |-- index.json              # generated curated index
@@ -225,7 +323,7 @@ not learned. The full rationale is in `docs/design.md`.
 |   `-- sample_queries.json     # 30 labelled evaluation questions
 |-- scripts\
 |   `-- build_index.py          # rebuild index.json from the documents
-|-- tests\                      # 9 offline test modules + helper
+|-- tests\                      # 10 offline Python test modules + helper
 |-- docs\
 |   |-- design.md
 |   |-- api_reference.md
@@ -263,12 +361,24 @@ All content is fictional and written for this project.
 ## Tests and evaluation
 
 ```powershell
+# Python engine, CLI, API, and web server
 python -m unittest discover -s tests -v
+
+# React components, pages, API client, and helpers
+cd frontend
+npm test
 ```
 
-Result on 2026-11-20: **82 tests passed, 0 failed**. The suite is fully offline:
-no network calls, no API keys, and no third-party packages. API tests start and
-stop a real local server on an ephemeral port.
+Result on 2026-12-02: **98 Python tests passed** (the original 82 plus 16 for
+the web server) and **37 frontend tests passed** across 11 Vitest files. The
+Python suite is fully offline: no network calls, no API keys, and no third-party
+packages. API and web-server tests start and stop a real local server on an
+ephemeral port. Frontend tests use mocked `fetch` responses and never touch the
+network.
+
+`npm run build` also runs the TypeScript compiler before Vite, so a successful
+production build is a type-check as well. The current build emits a 44.83 kB
+stylesheet (9.16 kB gzip) and a 331.16 kB JavaScript bundle (101.47 kB gzip).
 
 The evaluation set is a regression check, not a benchmark:
 
@@ -314,6 +424,15 @@ The brief asks the README to explain decisions. The main ones:
 8. **Prompt design as a written contract.** `docs/prompt_design.md` records the
    exact constraints that would be used if an LLM were connected later. The
    shipping implementation does not call one.
+9. **React frontend, standard-library backend.** The UI is a routed React 19 +
+   TypeScript application, but the server stays on `http.server` rather than
+   adding FastAPI. The retrieval engine was already tested and zero-dependency,
+   and `web_server.py` only adds `/api` aliases and static hosting. This keeps
+   the original Python behaviour intact and the project runnable with no Python
+   packages to install.
+10. **Real states, no mock data.** The library, detail pages, unanswered log,
+    thresholds, and score breakdown all read live API data. The only bundled
+    data are the existing synthetic policies and labelled sample questions.
 
 ---
 
@@ -330,8 +449,14 @@ The brief asks the README to explain decisions. The main ones:
 - The unresolved log stores question text. Redaction covers emails and
   phone-like numbers, but free-text names could still appear. Review the log
   before sharing it.
+- The browser keeps the six most recent questions in `localStorage` so they can
+  be reused. That is per-browser storage, not a server record; the Clear button
+  removes it. It is not encrypted, so avoid asking questions containing pupil
+  names on a shared computer.
 - The log has no rotation. A production version would add size limits and
   retention rules.
+- Building the frontend requires Node.js and an initial `npm install`. The
+  running application itself stays offline.
 - The evaluation set is small and was used while tuning the weights, so the
   100% result is optimistic.
 - The tool is not legal, safeguarding, or HR advice. Staff should always check
@@ -345,12 +470,23 @@ More detail, including mitigations, is in `docs/risks_and_limitations.md`.
 ## Security and privacy
 
 - No secrets, API keys, tokens, or credentials are used.
-- `.gitignore` excludes `.venv/`, `.env`, `__pycache__/`, `*.pyc`, and `var/`.
+- `.gitignore` excludes `.venv/`, `.env`, `__pycache__/`, `*.pyc`, `var/`, and
+  the frontend's `node_modules/` and `dist/`.
 - The server binds to `127.0.0.1` by default. It has no endpoints that modify the
   document index or policy files, but `GET /search` may append an unresolved
   question to the JSONL log when no approved answer is found.
-- Query length is capped at 500 characters; `top_k` is capped at 5.
+- Query length is capped at 500 characters; `top_k` is capped at 5. Invalid
+  tags, limits, and parameters return JSON `400` errors.
+- Static file serving resolves paths inside `frontend/dist`; a traversal attempt
+  cannot escape the build directory and falls back to the SPA shell.
+- The built app is served with `Content-Security-Policy`, `X-Frame-Options:
+  DENY`, `X-Content-Type-Options: nosniff`, `Referrer-Policy: no-referrer`, and
+  `Cache-Control: no-store`. CORS is limited to the two local Vite origins.
+- The API is read-only over HTTP (`GET`/`OPTIONS`); there is no upload, delete,
+  or document-write endpoint. The unresolved log is append-only.
 - The unresolved log redacts email addresses and phone-like numbers.
+- Recent questions stay in this browser's `localStorage` and can be cleared in
+  the UI; they are not sent anywhere except the local `/api/search` request.
 - All sample documents and questions are synthetic.
 
 ---
@@ -363,6 +499,8 @@ More detail, including mitigations, is in `docs/risks_and_limitations.md`.
 | `Index is out of date` | Run `python scripts/build_index.py`, then `python app.py validate` |
 | `Unknown tag` | Use a tag listed by `python app.py validate` |
 | `Query must not be empty` | Pass a non-empty question after `ask` or `search` |
+| Browser shows `Frontend build not found` | Run `cd frontend; npm install; npm run build`, then restart `python app.py serve-ui` |
+| Browser shows the offline banner | Start `python app.py serve-ui`, or run `python app.py serve` beside `npm run dev` |
 | Port already in use | Use `--port 8001` or another free port |
 | PowerShell blocks activation | Run `Set-ExecutionPolicy -Scope Process Bypass`, then activate again |
 
@@ -381,6 +519,8 @@ More detail, including mitigations, is in `docs/risks_and_limitations.md`.
 | `outputs/api_examples.md` | Captured API responses |
 | `outputs/evaluation_report.md` | Per-question evaluation results |
 | `outputs/sample_unresolved_log.jsonl` | Example unresolved-question records |
+| `frontend/src/` | React pages, components, hooks, typed API client, and styles |
+| `tests/test_web_server.py` | API aliases, static hosting, headers, CORS, and traversal tests |
 
 ---
 
@@ -396,5 +536,6 @@ More detail, including mitigations, is in `docs/risks_and_limitations.md`.
 - [x] Beginner-friendly Python
 - [x] No paid API or API key
 - [x] Independent project folder
+- [x] Responsive React browser application with real API-backed states
 - [x] Sample data, tested core flows, short demo, README explaining decisions
 - [x] Tests and documentation

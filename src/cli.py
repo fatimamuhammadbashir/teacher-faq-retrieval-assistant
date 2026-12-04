@@ -211,6 +211,19 @@ def build_parser() -> argparse.ArgumentParser:
     serve.add_argument("--port", type=int, default=8000, help="Port to bind (default: 8000).")
     serve.add_argument("--log", default=None, help="Override the unresolved-question log path.")
 
+    serve_ui = subparsers.add_parser(
+        "serve-ui",
+        help="Serve the built React application and its JSON API from one local port.",
+    )
+    serve_ui.add_argument("--host", default="127.0.0.1", help="Host to bind (default: 127.0.0.1).")
+    serve_ui.add_argument("--port", type=int, default=8000, help="Port to bind (default: 8000).")
+    serve_ui.add_argument("--log", default=None, help="Override the unresolved-question log path.")
+    serve_ui.add_argument(
+        "--static-dir",
+        default=None,
+        help="Override the frontend build directory (default: frontend/dist).",
+    )
+
     demo = subparsers.add_parser("demo", help="Run a short scripted demonstration.")
     demo.add_argument("--log", default=None, help="Override the unresolved-question log path.")
 
@@ -248,6 +261,20 @@ def main(argv: list[str] | None = None) -> int:
                 runtime.config,
                 host=args.host,
                 port=args.port,
+            )
+
+        if args.command == "serve-ui":
+            from .web_server import run_web_server
+
+            runtime = build_runtime(log_path=args.log)
+            return run_web_server(
+                runtime.answerer,
+                runtime.index,
+                runtime.log,
+                runtime.config,
+                host=args.host,
+                port=args.port,
+                static_dir=args.static_dir,
             )
 
         if args.command == "demo":
