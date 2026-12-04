@@ -35,6 +35,11 @@ than unsupported assertions**. This project implements all four:
 
 ---
 
+## Live demo
+
+**Policy Desk:** https://fip-policy-desk.vercel.app
+
+The deployment is a static Vite build plus one Vercel Python function. Vercel functions use ephemeral `/tmp` storage, so the unanswered-question log on the live site may reset when a function instance recycles. Use `python app.py serve-ui` locally for persistent data.
 ## Quick start
 
 Requirements:

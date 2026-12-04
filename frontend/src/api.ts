@@ -29,6 +29,7 @@ async function request<T>(path: string, init?: RequestInit): Promise<T> {
       ...init,
       headers: {
         Accept: 'application/json',
+        'X-Original-Path': path,
         ...(init?.headers ?? {}),
       },
     })

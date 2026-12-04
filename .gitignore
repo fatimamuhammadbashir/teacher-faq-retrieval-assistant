@@ -11,3 +11,7 @@ __pycache__/
 var/
 Thumbs.db
 .DS_Store
+
+# Node and Vercel local state
+node_modules/
+.vercel/
